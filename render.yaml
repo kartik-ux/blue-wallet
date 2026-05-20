@@ -1,0 +1,27 @@
+# Render.com blueprint — deploys the Blue Wallet backend.
+# How to use:
+#   1. Push this repo to GitHub.
+#   2. In Render, click "New +" → "Blueprint" → connect this repo.
+#   3. Render reads this file, provisions the service, and starts deploying.
+#   4. After deploy, set GEMINI_API_KEY in the service's Environment tab
+#      (optional — the chat assistant gracefully degrades without it).
+#   5. Copy the service's public URL into frontend/config.js before
+#      deploying the frontend to Netlify.
+services:
+  - type: web
+    name: blue-wallet-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r ../requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --workers 1 --timeout 120
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.3
+      - key: ALLOWED_ORIGIN
+        sync: false       # set this to your Netlify URL after frontend deploys
+      - key: GEMINI_API_KEY
+        sync: false       # optional; leave unset to disable the chat assistant
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash
+    healthCheckPath: /

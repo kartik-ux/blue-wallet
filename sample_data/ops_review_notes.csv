@@ -1,0 +1,81 @@
+Case_ID,Payment_ID,Reviewer_Note,Review_Outcome,Review_Date,Open_Action
+CASE-0001,PAY-000068,Insufficient evidence to decide.,Escalated,2026-01-13 07:19:00,Review merchant history
+CASE-0002,PAY-000009,Multiple payments within short window.,Escalated,2026-01-11 13:23:00,Escalate to fraud ops
+CASE-0003,PAY-000246,High value payment to new merchant. Awaiting customer confirmation.,Escalated,2026-02-07 02:39:00,Review merchant history
+CASE-0004,PAY-000179,IP country differs from merchant country.,Escalated,2026-02-17 19:02:00,Escalate to fraud ops
+CASE-0005,PAY-000160,Customer contacted and recognised transaction.,Closed - Legitimate,2026-01-10 17:58:00,Check device history
+CASE-0006,PAY-000186,High value payment to new merchant. Awaiting customer confirmation.,Escalated,2026-01-28 19:39:00,Check device history
+CASE-0007,PAY-000072,Possible account takeover pattern.,Escalated,2026-01-22 03:51:00,Review merchant history
+CASE-0008,PAY-000227,Insufficient evidence to decide.,Open,2026-01-08 22:17:00,Call customer
+CASE-0009,PAY-000306,High value payment to new merchant. Awaiting customer confirmation.,Escalated,2026-01-20 16:13:00,Call customer
+CASE-0010,PAY-000268,Customer contacted and recognised transaction.,Escalated,2026-02-04 19:23:00,Check device history
+CASE-0011,PAY-000176,False positive suspected due to travel behaviour.,Pending Evidence,2026-01-20 10:30:00,
+CASE-0012,PAY-000089,IP country differs from merchant country.,Escalated,2026-01-26 21:41:00,Review merchant history
+CASE-0013,PAY-000156,High value payment to new merchant. Awaiting customer confirmation.,Closed - Fraud,2026-01-11 10:08:00,Escalate to fraud ops
+CASE-0014,PAY-000015,Multiple payments within short window.,Open,2026-01-21 12:16:00,Review merchant history
+CASE-0015,PAY-000061,Insufficient evidence to decide.,Closed - Legitimate,2026-01-31 20:12:00,Check device history
+CASE-0016,PAY-000114,False positive suspected due to travel behaviour.,Open,2026-01-28 05:45:00,Review merchant history
+CASE-0017,PAY-000066,Possible account takeover pattern.,Escalated,2026-01-25 18:54:00,Check device history
+CASE-0018,PAY-000073,Insufficient evidence to decide.,Escalated,2026-02-20 23:54:00,Escalate to fraud ops
+CASE-0019,PAY-000117,IP country differs from merchant country.,Escalated,2026-01-31 13:51:00,
+CASE-0020,PAY-000158,Possible account takeover pattern.,Escalated,2026-01-08 18:09:00,Call customer
+CASE-0021,PAY-000065,IP country differs from merchant country.,Closed - Legitimate,2026-01-26 15:12:00,
+CASE-0022,PAY-000108,High value payment to new merchant. Awaiting customer confirmation.,Escalated,2026-02-14 11:32:00,Call customer
+CASE-0023,PAY-000067,Insufficient evidence to decide.,Pending Evidence,2026-02-09 05:34:00,Call customer
+CASE-0024,PAY-000041,Possible account takeover pattern.,Pending Evidence,2026-02-13 10:41:00,
+CASE-0025,PAY-000218,High value payment to new merchant. Awaiting customer confirmation.,Pending Evidence,2026-02-14 03:26:00,Check device history
+CASE-0026,PAY-000058,Multiple payments within short window.,Open,2026-01-27 06:58:00,Check device history
+CASE-0027,PAY-000040,Possible account takeover pattern.,Pending Evidence,2026-01-23 17:52:00,Review merchant history
+CASE-0028,PAY-000010,Customer contacted and recognised transaction.,Closed - Legitimate,2026-02-21 13:07:00,
+CASE-0029,PAY-000248,Insufficient evidence to decide.,Escalated,2026-02-11 18:34:00,Check device history
+CASE-0030,PAY-000221,False positive suspected due to travel behaviour.,Escalated,2026-02-16 22:35:00,
+CASE-0031,PAY-000022,IP country differs from merchant country.,Pending Evidence,2026-01-21 09:29:00,Call customer
+CASE-0032,PAY-000101,False positive suspected due to travel behaviour.,Escalated,2026-01-25 05:58:00,Escalate to fraud ops
+CASE-0033,PAY-000056,Insufficient evidence to decide.,Escalated,2026-01-10 17:46:00,Review merchant history
+CASE-0034,PAY-000017,False positive suspected due to travel behaviour.,Pending Evidence,2026-01-19 09:59:00,Review merchant history
+CASE-0035,PAY-000263,False positive suspected due to travel behaviour.,Escalated,2026-01-29 12:34:00,Call customer
+CASE-0036,PAY-000304,Customer contacted and recognised transaction.,Escalated,2026-01-10 05:12:00,Check device history
+CASE-0037,PAY-000031,Insufficient evidence to decide.,Pending Evidence,2026-01-22 17:35:00,Escalate to fraud ops
+CASE-0038,PAY-000241,Merchant category is elevated risk.,Closed - Legitimate,2026-01-11 13:55:00,Review merchant history
+CASE-0039,PAY-000130,Customer contacted and recognised transaction.,Closed - Fraud,2026-01-09 21:21:00,Escalate to fraud ops
+CASE-0040,PAY-000023,Customer contacted and recognised transaction.,Open,2026-01-23 02:18:00,
+CASE-0041,PAY-000034,Insufficient evidence to decide.,Open,2026-01-31 21:34:00,Check device history
+CASE-0042,PAY-000155,Merchant category is elevated risk.,Closed - Legitimate,2026-01-16 15:08:00,Call customer
+CASE-0043,PAY-000006,Multiple payments within short window.,Open,2026-02-17 23:11:00,
+CASE-0044,PAY-000050,High value payment to new merchant. Awaiting customer confirmation.,Open,2026-02-13 20:19:00,Escalate to fraud ops
+CASE-0045,PAY-000064,IP country differs from merchant country.,Closed - Legitimate,2026-01-12 00:37:00,Escalate to fraud ops
+CASE-0046,PAY-000309,Customer contacted and recognised transaction.,Escalated,2026-02-03 11:32:00,Review merchant history
+CASE-0047,PAY-000106,Insufficient evidence to decide.,Open,2026-02-07 14:22:00,Check device history
+CASE-0048,PAY-000301,Customer contacted and recognised transaction.,Open,2026-02-13 06:44:00,Review merchant history
+CASE-0049,PAY-000103,Insufficient evidence to decide.,Open,2026-01-14 16:13:00,
+CASE-0050,PAY-000095,False positive suspected due to travel behaviour.,Closed - Legitimate,2026-01-16 10:29:00,Escalate to fraud ops
+CASE-0051,PAY-000180,False positive suspected due to travel behaviour.,Pending Evidence,2026-02-18 13:40:00,Call customer
+CASE-0052,PAY-000047,Possible account takeover pattern.,Open,2026-02-18 05:35:00,Call customer
+CASE-0053,PAY-000075,False positive suspected due to travel behaviour.,Closed - Legitimate,2026-02-18 08:52:00,Call customer
+CASE-0054,PAY-000143,Possible account takeover pattern.,Open,2026-02-05 21:39:00,Escalate to fraud ops
+CASE-0055,PAY-000297,Insufficient evidence to decide.,Closed - Fraud,2026-01-30 03:58:00,
+CASE-0056,PAY-000181,High value payment to new merchant. Awaiting customer confirmation.,Pending Evidence,2026-02-20 06:26:00,Escalate to fraud ops
+CASE-0057,PAY-000083,High value payment to new merchant. Awaiting customer confirmation.,Pending Evidence,2026-01-17 11:48:00,Check device history
+CASE-0058,PAY-000257,Insufficient evidence to decide.,Closed - Fraud,2026-01-31 18:30:00,
+CASE-0059,PAY-000314,Possible account takeover pattern.,Pending Evidence,2026-02-17 03:08:00,Check device history
+CASE-0060,PAY-000123,Merchant category is elevated risk.,Closed - Fraud,2026-01-31 16:50:00,Check device history
+CASE-0061,PAY-000259,Possible account takeover pattern.,Pending Evidence,2026-01-26 05:52:00,Check device history
+CASE-0062,PAY-000292,IP country differs from merchant country.,Closed - Legitimate,2026-01-31 11:53:00,Call customer
+CASE-0063,PAY-000035,False positive suspected due to travel behaviour.,Closed - Fraud,2026-02-05 02:55:00,Escalate to fraud ops
+CASE-0064,PAY-000051,Insufficient evidence to decide.,Pending Evidence,2026-01-19 02:45:00,Review merchant history
+CASE-0065,PAY-000008,Multiple payments within short window.,Open,2026-02-15 02:37:00,Call customer
+CASE-0066,PAY-000271,Multiple payments within short window.,Closed - Fraud,2026-01-25 19:29:00,Check device history
+CASE-0067,PAY-000112,Insufficient evidence to decide.,Open,2026-01-19 01:28:00,Call customer
+CASE-0068,PAY-000099,Insufficient evidence to decide.,Open,2026-02-14 19:31:00,Call customer
+CASE-0069,PAY-000145,Possible account takeover pattern.,Pending Evidence,2026-01-29 09:33:00,Check device history
+CASE-0070,PAY-000088,Multiple payments within short window.,Closed - Legitimate,2026-01-17 13:11:00,Call customer
+CASE-0071,PAY-000276,Customer contacted and recognised transaction.,Closed - Fraud,2026-02-06 04:52:00,Check device history
+CASE-0072,PAY-000003,False positive suspected due to travel behaviour.,Pending Evidence,2026-01-22 19:32:00,Check device history
+CASE-0073,PAY-000110,Customer contacted and recognised transaction.,Closed - Fraud,2026-02-12 08:24:00,Escalate to fraud ops
+CASE-0074,PAY-000244,IP country differs from merchant country.,Closed - Legitimate,2026-02-07 14:47:00,Escalate to fraud ops
+CASE-0075,PAY-000188,IP country differs from merchant country.,Closed - Legitimate,2026-02-17 10:53:00,
+CASE-0076,PAY-000302,Customer contacted and recognised transaction.,Closed - Legitimate,2026-02-07 11:50:00,Review merchant history
+CASE-0077,PAY-000226,Possible account takeover pattern.,Closed - Legitimate,2026-02-01 03:28:00,Escalate to fraud ops
+CASE-0078,PAY-000055,High value payment to new merchant. Awaiting customer confirmation.,Escalated,2026-02-15 11:52:00,Call customer
+CASE-0079,PAY-000093,High value payment to new merchant. Awaiting customer confirmation.,Pending Evidence,2026-02-14 13:04:00,
+CASE-0080,PAY-000182,Possible account takeover pattern.,Escalated,2026-02-15 13:11:00,Call customer

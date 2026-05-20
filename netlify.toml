@@ -1,0 +1,19 @@
+# Netlify deployment settings for the Blue Wallet frontend.
+# Publish the frontend folder as-is — there is no build step.
+[build]
+  base    = "frontend"
+  publish = "."
+  command = "echo 'No build needed — static site'"
+
+# Long cache for sample data CSVs (they don't change between deploys).
+[[headers]]
+  for = "/sample_data/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+# Don't cache config.js — it's the runtime backend URL pointer and
+# the user may want to update it without a full redeploy.
+[[headers]]
+  for = "/config.js"
+  [headers.values]
+    Cache-Control = "no-cache, no-store, must-revalidate"
