@@ -9,4 +9,4 @@
  *   python backend/app.py
  * because the backend serves the frontend at the same origin.
  */
-window.BLUE_WALLET_BACKEND = "";
+window.BLUE_WALLET_BACKEND = "https://blue-wallet-api.onrender.com";
